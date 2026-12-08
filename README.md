@@ -47,44 +47,28 @@ Explore my projects and development work:
 
 [![Repositories](https://img.shields.io/badge/Explore-GitHub%20Repositories-181717?style=for-the-badge&logo=github)](https://github.com/vamsimeenan?tab=repositories)
 
-## 📊 GitHub Statistics
+## 🧠 Technical Interests
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=vamsimeenan&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics" />
-</p>
+- **Software Engineering:** Writing clean, efficient, and maintainable code.
+- **Artificial Intelligence:** Exploring Agentic AI, Generative AI, Machine Learning, and Deep Learning.
+- **Cloud Computing:** Understanding cloud infrastructure, distributed systems, and scalable applications.
+- **Data Science:** Exploring data analysis, visualization, and data-driven solutions.
+- **Backend Engineering:** Building APIs, working with databases, and designing reliable applications.
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vamsimeenan&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
-</p>
+## 🎯 Learning Goals
 
-## 🤝 Connect With Me
+- Strengthen problem-solving and algorithmic thinking.
+- Develop practical backend and cloud-based applications.
+- Understand how intelligent AI systems and agents work.
+- Apply machine learning and data science to real-world problems.
+- Continuously improve software development practices.
 
-<p>
-  <a href="https://github.com/vamsimeenan">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
+## 💡 My Approach
+
+I believe in learning by building. I focus on understanding fundamentals, experimenting with new technologies, solving challenging problems, and turning ideas into practical projects.
 
 ---
 
 <p align="center">
-  <b>Learn • Build • Innovate 🚀</b>
-</p>
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=vamsimeenan&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vamsimeenan&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
-</p>
-
-## 🤝 Connect With Me
-
-<p align="center">
-  <a href="https://github.com/vamsimeenan">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile" />
-  </a>
+  <b>Curious Mind • Continuous Learning • Building for the Future 🚀</b>
 </p>
