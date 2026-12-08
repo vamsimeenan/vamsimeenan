@@ -1,77 +1,72 @@
-<h1 align="center">Hi, I'm Vamsi 👋</h1>
+<h1 align="center">Hi 👋, I'm Vamsi Meenan</h1>
 
-<h3 align="center">Aspiring Software Developer | Backend Development | Problem Solving</h3>
+<h3 align="center">Aspiring Software Engineer | AI & Cloud Enthusiast</h3>
 
 <p align="center">
-  B.Tech student at NIT Andhra Pradesh
+  B.Tech EEE Student at <b>NIT Andhra Pradesh</b>
+</p>
+
+<p align="center">
+  Passionate about software development, problem-solving, artificial intelligence, and building practical technology solutions.
 </p>
 
 ---
 
-## About Me
+## 👨‍💻 About Me
 
-- 🎓 B.Tech student in Electrical and Electronics Engineering.
-- 💻 Interested in software engineering and backend development.
-- 🔧 Building projects involving Python, Flask, REST APIs, databases, and automation.
-- 📚 Practicing Data Structures and Algorithms.
-- 🚀 Focused on building reliable, practical software applications.
+- 🎓 Electrical and Electronics Engineering undergraduate at NIT Andhra Pradesh.
+- 💻 Interested in Software Engineering and Backend Development.
+- ☁️ Exploring Cloud Computing and scalable technologies.
+- 🤖 Exploring Agentic AI, Generative AI, Machine Learning, and Deep Learning.
+- 📊 Interested in Data Science and Data Analytics.
+- 🧩 Continuously improving my DSA and problem-solving skills.
 
-## Technical Interests
+## 🧰 Skills & Technologies
 
-- Backend Development
-- REST API Development
-- Database Management
-- Data Structures and Algorithms
-- Software Testing
-- CI/CD and Docker
-- Machine Learning and AI Applications
+| Category | Technologies |
+|---|---|
+| **Languages** | Python, C++, SQL |
+| **Core Concepts** | Data Structures & Algorithms, OOP, DBMS |
+| **Backend** | Flask, REST APIs |
+| **AI & ML** | Agentic AI, Generative AI, Machine Learning, Deep Learning |
+| **Data Science** | Data Science, Data Analytics, Data Visualization |
+| **Cloud** | Cloud Computing |
+| **Tools** | Git, GitHub, VS Code |
 
-## Featured Projects
+## 🎯 Current Focus
 
-### 1. Cloud File Storage
-A Flask-based file storage application with authentication, storage backends, sharing links, and file-integrity checks.
+- Strengthening Data Structures and Algorithms.
+- Developing backend applications and REST APIs.
+- Exploring AI agents and intelligent applications.
+- Learning cloud technologies and distributed systems.
+- Building practical software projects.
 
-[View Project](https://github.com/vamsimeenan/cloud-file-storage)
+## 🚀 Projects
 
-### 2. Real-Time Task Analytics
-A task management application with live updates, analytics, REST APIs, and automated tests.
+Explore my projects and development work:
 
-[View Project](https://github.com/vamsimeenan/realtime-task-analytics)
+[![Repositories](https://img.shields.io/badge/Explore-GitHub%20Repositories-181717?style=for-the-badge&logo=github)](https://github.com/vamsimeenan?tab=repositories)
 
-### 3. Network Monitoring and Security
-A monitoring application for network availability, latency, and security-related events.
+## 📊 GitHub Statistics
 
-[View Project](https://github.com/vamsimeenan/network-monitoring-security)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=vamsimeenan&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics" />
+</p>
 
-### 4. Business Intelligence Sales Dashboard
-A sales analytics application featuring business KPIs, customer segmentation, and forecasting.
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vamsimeenan&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
+</p>
 
-[View Project](https://github.com/vamsimeenan/business-intelligence-sales)
-
-### 5. Online Appointment Booking
-A booking application with availability management and double-booking prevention.
-
-[View Project](https://github.com/vamsimeenan/online-appointment-booking)
-
-### 6. AI Resume Analyzer
-A resume analysis application using text processing and similarity-based matching.
-
-[View Project](https://github.com/vamsimeenan/ai-resume-analyzer)
-
-## GitHub
+## 🤝 Connect With Me
 
 <p>
   <a href="https://github.com/vamsimeenan">
-    <img src="https://github-readme-stats.vercel.app/api?username=vamsimeenan&show_icons=true&theme=default" alt="GitHub Stats" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-</p>
-
-<p>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vamsimeenan&layout=compact&theme=default" alt="Top Languages" />
 </p>
 
 ---
 
 <p align="center">
-  <b>Always learning. Always building.</b>
+  <b>Learn • Build • Innovate 🚀</b>
 </p>
